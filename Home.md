@@ -1,11 +1,15 @@
-Roadmap:
+Roadmap v4:
+* Add areas to line charts
+* Rationalize title values in bar charts.
+* Add extra rendering options (only show last point on line, position of axis)
+* Tidy up documentation
+* Setup live examples
+* Update dependant libraries
 
-    Add areas to lines-charts (stacked and none)
-    Solve tooltips
-    Solve zooming
-    Add sampling
-    Move bar chart labels out of rects, so they have potentially more space to be rendered (on top of the rects), but no longer one element group?
-    Add title value to rects?
-    Add line chart labels
-    Add table representation
+
+Roadmap future:
+* Solve tooltips
+* Solve zooming
+* Add sampling
+    
 
