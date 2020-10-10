@@ -7,7 +7,7 @@ Roadmap v4:
 * Tidy up documentation
 * Setup live examples
 * Update dependant libraries
-* Rationalize title values in bar charts.
+* ~~Rationalize title values in bar charts.~~
 
 
 Roadmap future:
