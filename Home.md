@@ -1,18 +1,16 @@
-Roadmap v4:
+Roadmap v6:
 
-* Add areas to line charts
-* Improve alternative chart representation for accessibility
---
-* Add extra rendering options (only show last point on line, position of axis)
+* ~~Add areas to line charts~~
+* ~~Rationalize title values in bar charts.~~
 * Tidy up documentation
 * Setup live examples
 * Update dependant libraries
-* ~~Rationalize title values in bar charts.~~
+* Line - expose Label type
+
 
 
 Roadmap future:
-* Solve tooltips
+* Add extra rendering options (only show last point on line, position of axis)
 * Solve zooming
-* Add sampling
     
 
