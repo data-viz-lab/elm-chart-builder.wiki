@@ -6,6 +6,7 @@ Roadmap v6:
 * Setup live examples
 * Update dependant libraries
 * Line - expose Label type
+* Does withLabel argument xGroupLabel make sense?
 
 
 
